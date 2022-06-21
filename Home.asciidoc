@@ -1,4 +1,4 @@
-{{ficha de persona
++{{ficha de persona
 | imagen = 
 
 }}
@@ -77,5 +77,5 @@ Es miembro junto con [[Santi García Cremades]], [[Ana Payo Payo]] y [[Eduardo S
 [[Categoría:Nacidos en Burgos]]
 [[Categoría:Físicos de España del siglo XXI]]
 [[Categoría:Alumnado de la Universidad Complutense de Madrid]]
-[[Categoría:Divulgadores científicos en medios audiovisuales]]
+[[Categoría:Divulgadores científicos en medios audiovisuales]]+
 
